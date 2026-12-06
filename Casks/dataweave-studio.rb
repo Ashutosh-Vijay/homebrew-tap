@@ -1,9 +1,9 @@
 cask "dataweave-studio" do
   arch arm: "aarch64", intel: "x64"
 
-  version "3.7.1"
-  sha256 arm:   "385bfff78209eed4086c45ed5ab0c127608edc3b1d4db1ca4244765fbf33d6ff",
-         intel: "e21f25264a68776f21b0b0b7100f72e6cf44cca438e29c25e8f812d51903517c"
+  version "3.8.0"
+  sha256 arm:   "761b5b4ab8f7a8ef9b11d4b1f4074be6c7475ba9e487d3fe957394675a983c84",
+         intel: "07033b50f0f32ac276811bc60865541afcbc13e44d4dcc284654bf5cc97d79c3"
 
   url "https://github.com/Ashutosh-Vijay/DataWeave-Studio/releases/download/v#{version}/DataWeave.Studio_#{version}_#{arch}.dmg"
   name "DataWeave Studio"
